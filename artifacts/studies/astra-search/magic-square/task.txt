@@ -1,0 +1,1 @@
+Find the exact minimum total distance of the four edge-middle cells to their nearest perfect squares among all 3x3 magic squares of distinct positive integers with square corners and center n squared, 1 <= n <= 5000. Return an attaining grid and the number of admissible grids before minimization up to rotations and reflections.

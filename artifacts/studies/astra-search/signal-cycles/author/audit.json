@@ -1,0 +1,63 @@
+{
+  "reference": {
+    "pass": true,
+    "stretches": {
+      "s04": true,
+      "s05": true,
+      "s06": true,
+      "s07": true,
+      "s08": true,
+      "s09": true,
+      "s10": true
+    }
+  },
+  "calibration": {
+    "pass": true,
+    "stretches": {
+      "s01": true,
+      "s02": true,
+      "s03": true
+    }
+  },
+  "test_cycles": 95,
+  "sample_count": 10772,
+  "calibration_bounds": [
+    0.4074074074074074,
+    0.6296296296296297
+  ],
+  "threshold": 0.5185185185185185,
+  "matched_gap_pairs": 55,
+  "correct_pair_decisions": 55,
+  "baseline_settings": 357,
+  "baseline_passes": 0,
+  "calibration_selected_baseline": [
+    1,
+    0.05,
+    14,
+    0,
+    28,
+    0,
+    0
+  ],
+  "lowest_test_error": 28,
+  "example_widths": [
+    [
+      3,
+      0.35,
+      14,
+      0,
+      28,
+      0,
+      0
+    ],
+    [
+      51,
+      0.35,
+      17,
+      51,
+      33,
+      95,
+      0
+    ]
+  ]
+}

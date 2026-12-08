@@ -1,0 +1,63 @@
+{
+  "s04": {
+    "expected": 16,
+    "submitted": 16,
+    "matched": 16,
+    "absolute_errors": {
+      "0": 14,
+      "1": 2
+    }
+  },
+  "s05": {
+    "expected": 14,
+    "submitted": 14,
+    "matched": 14,
+    "absolute_errors": {
+      "0": 14
+    }
+  },
+  "s06": {
+    "expected": 16,
+    "submitted": 16,
+    "matched": 16,
+    "absolute_errors": {
+      "0": 15,
+      "1": 1
+    }
+  },
+  "s07": {
+    "expected": 10,
+    "submitted": 10,
+    "matched": 10,
+    "absolute_errors": {
+      "1": 1,
+      "0": 9
+    }
+  },
+  "s08": {
+    "expected": 16,
+    "submitted": 16,
+    "matched": 16,
+    "absolute_errors": {
+      "0": 14,
+      "1": 2
+    }
+  },
+  "s09": {
+    "expected": 13,
+    "submitted": 13,
+    "matched": 13,
+    "absolute_errors": {
+      "0": 12,
+      "1": 1
+    }
+  },
+  "s10": {
+    "expected": 10,
+    "submitted": 10,
+    "matched": 10,
+    "absolute_errors": {
+      "0": 10
+    }
+  }
+}

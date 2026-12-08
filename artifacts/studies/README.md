@@ -106,3 +106,7 @@ The editable paper authority on `main` is
 [the master framework draft](../paper/master/featuregraph_master_draft.md).
 Released alpha and beta histories remain authoritative on their frozen refs and
 are not duplicated here.
+
+## Research notes
+
+[What made the search small?](astra-search/README.md) examines four first-attempt GPT-6.2 Astra trials on synthetic signals, a grid puzzle, and a bounded magic-square problem. The note includes the tasks, reference code, and scored submissions.

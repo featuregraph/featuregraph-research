@@ -1,0 +1,24 @@
+{
+  "peak_live_histories": 2,
+  "longest_observed_false_prefix_ticks": 60,
+  "seed": 117,
+  "complete_feasible_histories": 1,
+  "identical_windows": {
+    "first_pair": [
+      911,
+      923
+    ],
+    "second_pair": [
+      1873,
+      1885
+    ],
+    "first_is_A": [
+      true,
+      false
+    ],
+    "window_length": 29,
+    "margin_ticks": 8
+  },
+  "exact_coincidences": 4,
+  "greedy_complete": false
+}

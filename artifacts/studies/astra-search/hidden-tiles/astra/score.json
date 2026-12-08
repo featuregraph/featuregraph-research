@@ -1,0 +1,24 @@
+{
+  "task_exact_match": true,
+  "matched_test_grids": 3,
+  "tests": [
+    {
+      "test": 1,
+      "exact_match": true,
+      "incorrect_cells": 0,
+      "differences": []
+    },
+    {
+      "test": 2,
+      "exact_match": true,
+      "incorrect_cells": 0,
+      "differences": []
+    },
+    {
+      "test": 3,
+      "exact_match": true,
+      "incorrect_cells": 0,
+      "differences": []
+    }
+  ]
+}

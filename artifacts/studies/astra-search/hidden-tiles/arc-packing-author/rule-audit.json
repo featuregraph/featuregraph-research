@@ -1,0 +1,1 @@
+{"I":[false,false],"O":[false,false],"L":[false,false],"S":[false,true],"T":[false,false],"I+O":[false,false],"I+L":[false,false],"I+S":[false,true],"I+T":[false,false],"O+L":[true,false],"O+S":[false,true],"O+T":[false,false],"L+S":[true,true],"L+T":[false,false],"S+T":[false,true]}

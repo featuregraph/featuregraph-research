@@ -1,0 +1,16 @@
+{
+  "period_min": 20,
+  "period_max": 42,
+  "max_period_change": 3,
+  "calibration_end": 170,
+  "last_tick": 2300,
+  "response": [
+    2,
+    5,
+    8,
+    10,
+    8,
+    5,
+    2
+  ]
+}
