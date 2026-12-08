@@ -1,0 +1,89 @@
+{
+  "pass": true,
+  "cases": {
+    "c17a295570": {
+      "clamp_mm": -38,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.76393,
+      "hold_clearance_mm": 53.76393
+    },
+    "ac74ce6237": {
+      "clamp_mm": -11,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.88166,
+      "hold_clearance_mm": 53.88166
+    },
+    "e0d129f8b8": {
+      "clamp_mm": 11,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.88166,
+      "hold_clearance_mm": 53.88166
+    },
+    "863315a7dd": {
+      "clamp_mm": -17,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.29368,
+      "hold_clearance_mm": 54.29368
+    },
+    "7154359902": {
+      "clamp_mm": -24,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.96995,
+      "hold_clearance_mm": 53.96995
+    },
+    "5a7cf663b1": {
+      "clamp_mm": 24,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.96995,
+      "hold_clearance_mm": 53.96995
+    },
+    "39d05b06c8": {
+      "clamp_mm": -34,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.18577,
+      "hold_clearance_mm": 54.18577
+    },
+    "2576e5aeca": {
+      "clamp_mm": 17,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.29368,
+      "hold_clearance_mm": 54.29368
+    },
+    "53e998deb7": {
+      "clamp_mm": 30,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.1171,
+      "hold_clearance_mm": 54.1171
+    },
+    "08bd89878d": {
+      "clamp_mm": 38,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 53.76393,
+      "hold_clearance_mm": 53.76393
+    },
+    "d7c9937604": {
+      "clamp_mm": 34,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.18577,
+      "hold_clearance_mm": 54.18577
+    },
+    "e82fa603bd": {
+      "clamp_mm": -30,
+      "passed": true,
+      "peak_tilt_deg": 0.0,
+      "hold_rise_mm": 54.1171,
+      "hold_clearance_mm": 54.1171
+    }
+  }
+}

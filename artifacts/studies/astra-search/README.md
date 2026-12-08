@@ -52,3 +52,7 @@ For a follow-up, I would test one variable before adding another rule. Give fres
 | Bounded magic square | [Problem statement](magic-square/task.txt) | [Exhaustive search](magic-square/reference.py) | [Submitted grid, count, and penalty](magic-square/astra-submission.json) |
 
 Run the magic-square search with `python magic-square/reference.py` from this directory. The other three reference folders contain their reproduction commands.
+
+## Follow-up in MuJoCo
+
+[When the load changes where the clamp must go](balance-point-lift/README.md) compares a concealed socket that a fixed sweep could seat with a sealed beam that required different clamp coordinates. It includes the force traces, the full nominal clamp sweep, and the scored Astra submission.
