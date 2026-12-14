@@ -156,8 +156,41 @@
       .bubble { max-width: 90%; }
     }
   </style>
+<link rel="stylesheet" href="https://research.featuregraph.ai/app-navigation.css">
 </head>
 <body>
+<header class="fg-site-header">
+  <a class="brand" href="https://featuregraph.ai/" aria-label="FeatureGraph home"><span>◇</span>FeatureGraph</a>
+  <button class="menu-toggle" hidden type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Primary navigation">
+    <a href="https://research.featuregraph.ai/index.html">Updates</a>
+    <a href="https://research.featuregraph.ai/research.html">Research</a>
+    <a href="https://research.featuregraph.ai/studies.html">Studies</a>
+    <a href="https://research.featuregraph.ai/software.html">Software</a>
+    <a href="https://research.featuregraph.ai/product.html">For Teams</a>
+    <a href="https://research.featuregraph.ai/about.html">About</a>
+    <a class="ext ext-first" href="https://featuregraph-framework.readthedocs.io/" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+    <a class="ext" href="https://blog.featuregraph.ai/" target="_blank" rel="noopener noreferrer">Blog ↗</a>
+    <a class="ext" href="https://github.com/featuregraph/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </nav>
+</header>
+<script>
+(function () {
+  const header = document.querySelector(".fg-site-header");
+  const button = header.querySelector(".menu-toggle");
+  function setOpen(open) {
+    header.classList.toggle("nav-open", open);
+    button.setAttribute("aria-expanded", String(open));
+  }
+  button.hidden = false;
+  header.classList.add("has-toggle");
+  button.addEventListener("click", () => setOpen(!header.classList.contains("nav-open")));
+  header.addEventListener("keydown", event => {
+    if (event.key === "Escape") { setOpen(false); button.focus(); }
+  });
+  window.matchMedia("(min-width:801px)").addEventListener("change", () => setOpen(false));
+})();
+</script>
   <div class="shell">
     <main>
       <header>
